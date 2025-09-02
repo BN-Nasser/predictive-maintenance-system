@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+/venv/
+__pycache__/
+*.pyc
+
+# Trained models (optional, but good practice if they are large)
+*.pkl
+*.joblib
+
+# IDE and OS specific files
+.idea/
+.vscode/
+*.DS_Store
