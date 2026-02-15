@@ -8,6 +8,10 @@ __pycache__/
 *.pkl
 *.joblib
 
+# Video files (large media)
+*.mp4
+final project.mp4
+
 # IDE and OS specific files
 .idea/
 .vscode/
