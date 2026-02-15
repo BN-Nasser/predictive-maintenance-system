@@ -65,20 +65,20 @@ graph TD
     K -->|Dashboard Display| M["🌐 Streamlit UI<br/>Interactive Dashboard"]
     M -->|Visualization| N["📉 Performance Metrics<br/>Confusion Matrix + ROC"]
     
-    style A fill:#e1f5ff
-    style B fill:#f3e5f5
-    style C fill:#fff3e0
-    style D fill:#fff3e0
-    style E fill:#e8f5e9
-    style F fill:#fce4ec
-    style G fill:#fff9c4
-    style H fill:#c8e6c9
-    style I fill:#ffccbc
-    style J fill:#fce4ec
-    style K fill:#b2dfdb
-    style M fill:#c5cae9
-    style N fill:#d1c4e9
-    style L fill:#ffe0b2
+    style A fill:#1e88e5,stroke:#0d47a1,stroke-width:2px,color:#fff
+    style B fill:#43a047,stroke:#1b5e20,stroke-width:2px,color:#fff
+    style C fill:#fb8c00,stroke:#e65100,stroke-width:2px,color:#fff
+    style D fill:#fb8c00,stroke:#e65100,stroke-width:2px,color:#fff
+    style E fill:#00acc1,stroke:#00695c,stroke-width:2px,color:#fff
+    style F fill:#7e57c2,stroke:#512da8,stroke-width:2px,color:#fff
+    style G fill:#fvb300,stroke:#ff8f00,stroke-width:2px,color:#000
+    style H fill:#26a69a,stroke:#00695c,stroke-width:2px,color:#fff
+    style I fill:#e53935,stroke:#b71c1c,stroke-width:2px,color:#fff
+    style J fill:#7e57c2,stroke:#512da8,stroke-width:2px,color:#fff
+    style K fill:#00acc1,stroke:#00695c,stroke-width:2px,color:#fff
+    style M fill:#1565c0,stroke:#0d47a1,stroke-width:2px,color:#fff
+    style N fill:#6a1b9a,stroke:#4a148c,stroke-width:2px,color:#fff
+    style L fill:#0097a7,stroke:#006064,stroke-width:2px,color:#fff
 ```
 
 ---
@@ -176,7 +176,7 @@ predictive-maintenance-system/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/predictive-maintenance.git
+   git clone https://github.com/MO-NASSER9/predictive-maintenance.git
    cd predictive-maintenance
    ```
 
@@ -417,9 +417,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Project Developer**: [Your Name]
+**Project Developer**: Mohamed Nasser
 
-**Contact**: [Your Email]
+**Contact Information**:
+- 📧 **Email**: [mohamed.bn.nasser2001@gmail.com](mailto:mohamed.bn.nasser2001@gmail.com)
+- 📱 **Phone**: +20 102 765 2773
+- 🐙 **GitHub**: [@MO-NASSER9](https://github.com/MO-NASSER9)
+- 💼 **Portfolio**: [linkedin.com/in/your-profile](https://linkedin.com)
 
 ---
 
